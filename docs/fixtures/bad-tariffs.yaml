@@ -1,0 +1,7 @@
+# Учебный отрицательный пример, только для проверки кода 3.
+tariffs: {}
+limits:
+  weight_min: 0.1
+  weight_max: 50
+  distance_min: 1
+  distance_max: 1000

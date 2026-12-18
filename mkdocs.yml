@@ -1,0 +1,32 @@
+site_name: delivery-cli — ЕСПД
+site_description: Документация программы расчёта стоимости доставки 0.1.0
+theme:
+  name: material
+  language: ru
+  font: false
+  palette:
+    primary: indigo
+  features:
+    - navigation.sections
+    - content.code.copy
+nav:
+  - Обзор: README.md
+  - Ведомость: plan.md
+  - Документы ЕСПД:
+      - Описание программы: program.md
+      - Руководство оператора: operator.md
+      - Руководство системного программиста: system.md
+      - Пояснительная записка: note.md
+  - Контроль качества:
+      - Матрица трассировки: traceability.md
+      - Протокол проверки: verification.md
+      - Перекрёстное ревью: review.md
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
